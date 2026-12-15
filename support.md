@@ -67,7 +67,7 @@ For the Android app, give your phone model and Android version instead.{% endif 
 
 <details>
 <summary>Can I get my log out?</summary>
-<p>Yes. Settings → Export log turns your whole record into a CSV file, created on your device and sent only where you send it.</p>
+<p>Yes. Settings&nbsp;→ Export log turns your whole record into a CSV file, with spending in a second file if you recorded any. Each file is created on your device and sent only where you send it.</p>
 </details>
 
 <details>
@@ -146,6 +146,12 @@ For the Android app, give your phone model and Android version instead.{% endif 
 <details>
 <summary>What is Apple Health on Trends?</summary>
 <p>{% if state < 2 %}From version 1.5, {% endif %}Trends can show four figures from Apple Health beside your log: resting heart rate, sleep, heart rate variability, and wrist temperature, each as your own average on nights you logged drinks and on nights you recorded as no alcohol. They are off until you turn them on in Settings → Apple Health on Trends, or from a card on Trends that asks once. An Apple Watch records them, so without one Health may have none and Trends shows nothing. Tallyist reads them on your device when Trends shows them and never stores them. Turn a switch off any time, or remove access in the Health app under Sharing → Apps → Tallyist.</p>
+</details>
+
+<details>
+<summary>How do I record what I spend on drinks?</summary>
+<p>In version 1.8 and later, turn on Settings&nbsp;→ Spending&nbsp;→ Track spending. Then tap Add spending on the Today screen, in the plus menu in History, or on a day you open in the Calendar. Each entry holds an amount, the day it belongs to, and, if you want, where: Out or Home. An amount is in your device's currency unless you pick another for that entry.{% if android %} The Android app does not record spending.{% endif %}</p>
+<p>Trends shows what you recorded over the range you pick. In the Calendar's month view, a day's spending is under its date, and the month and year cards show their totals. Amounts in different currencies are never added together or converted. Settings&nbsp;→ Export log puts your spending in a second file. Turning Track spending off hides spending and keeps what you recorded.</p>
 </details>
 
 ## Documents

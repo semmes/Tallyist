@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Tallyist Privacy Policy
 
-**Last updated: December 14, 2026**
+**Last updated: December 22, 2026**
 
 Tallyist does not collect your data. Nothing you log leaves your control.
 
@@ -31,6 +31,9 @@ against the app's privacy manifests and entitlements.
   last logged a drink, and when the app last read from Apple Health. It holds
   none of the figures read for Apple Health on Trends, and it is never sent
   anywhere.
+- The random identifiers of each drink you change or remove, and when you did,
+  kept until Apple Health has the change and, after a removal, for about a
+  month. They say nothing else about the drink.
 
 All of it is stored on your device, in the app's own storage. If you use
 Tallyist on Apple Watch, the watch keeps its own copy of your log in the same
@@ -116,8 +119,11 @@ charged.
 - iCloud copies can be removed in the iOS Settings app under your Apple
   Account → iCloud → Manage Account Storage.
 - Data saved to Health is yours in Health: delete it there under Browse →
-  Other Data → Alcohol Consumption. Nothing Tallyist reads for Apple Health on
-  Trends is ever stored, so there is nothing of it to delete.
+  Other Data → Alcohol Consumption. A drink you delete there leaves your
+  Tallyist log too, the next time you open the app. Deleting many days of drinks
+  there at once, as Health's Delete All does, leaves the drinks you logged in
+  Tallyist alone. Nothing Tallyist reads for Apple Health on Trends is ever
+  stored, so there is nothing of it to delete.
 
 ## Changes to this policy
 

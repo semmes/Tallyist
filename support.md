@@ -72,7 +72,7 @@ For the Android app, give your phone model and Android version instead.{% endif 
 
 <details>
 <summary>How do I delete my data?</summary>
-<p>Any entry you logged can be deleted in the app. A drink or a no-alcohol day that another app recorded in Apple Health is deleted in that app or in the Health app, and Tallyist follows. Deleting the app removes everything stored on the device.{% if state >= 2 %} On Apple Watch, deleting the watch app removes the watch's copy.{% endif %} iCloud copies can be removed in the iOS Settings app under your Apple Account → iCloud → Manage Account Storage. Drinks saved to Apple Health can be deleted there, under Browse → Other Data → Alcohol Consumption.</p>
+<p>Any entry you logged can be deleted in the app. A drink or a no-alcohol day that another app recorded in Apple Health is deleted in that app or in the Health app, and Tallyist follows. Deleting the app removes everything stored on the device.{% if state >= 2 %} On Apple Watch, deleting the watch app removes the watch's copy.{% endif %} iCloud copies can be removed in the iOS Settings app under your Apple Account → iCloud → Manage Account Storage. Drinks saved to Apple Health can be deleted there, under Browse → Other Data → Alcohol Consumption. From version 1.9, a drink you delete there leaves Tallyist too, the next time you open the app. Deleting many days of drinks there at once, as Health's Delete All does, leaves the drinks you logged in Tallyist alone.</p>
 </details>
 
 <details>

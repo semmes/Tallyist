@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Tallyist Privacy Policy
 
-**Last updated: December 22, 2026**
+**Last updated: December 31, 2026**
 
 Tallyist does not collect your data. Nothing you log leaves your control.
 
@@ -55,14 +55,13 @@ way. There are no accounts and no sign-up.
 - **Apple Health on Trends.** Only if you turn it on, Tallyist also reads four
   other kinds of Health data: resting heart rate, sleep, heart rate
   variability, and sleeping wrist temperature, along with the unit your Health
-  app shows temperature in. Each has its own switch in Settings, under Apple
-  Health on Trends, and all four are off until you turn them on there or from
-  a card on Trends that asks once. The data is read on your device when Trends
-  shows it, used only to show your own averages on nights you logged drinks
-  and nights you recorded as no alcohol, and then discarded. None of it is
-  saved in the app, synced to iCloud, written back to Health, or sent
-  anywhere. You can turn a switch off, or revoke access in Health, at any
-  time. Tallyist reads no other Health data.
+  app shows temperature in. Each has its own switch in Settings, and all four
+  are off until you turn them on there or from a card on Trends that asks once.
+  The data is read on your device when Trends shows it, used only to show your
+  own averages on nights you logged drinks and nights you recorded as no
+  alcohol, and then discarded. None of it is saved in the app, synced to
+  iCloud, written back to Health, or sent anywhere. You can turn a switch off,
+  or revoke access in Health, at any time. Tallyist reads no other Health data.
 - **Apple Watch.** If you use Tallyist on Apple Watch, your iPhone sends two
   settings straight to your paired watch: your region and what the plus button
   logs, with the time it sent them. Nothing else about you travels that way,

@@ -50,18 +50,22 @@ way. There are no accounts and no sign-up.
   "alcoholic beverages", and Tallyist reads that same category back — including
   drinks that other apps recorded there, which then appear in your Tallyist log,
   clearly labeled, and days they recorded as zero drinks, which appear as
-  no-alcohol days. You can grant, refuse, or revoke this at any time in the
-  Health app, or in the Settings app under Privacy & Security.
-- **Apple Health on Trends.** Only if you turn it on, Tallyist also reads four
-  other kinds of Health data: resting heart rate, sleep, heart rate
-  variability, and sleeping wrist temperature, along with the unit your Health
-  app shows temperature in. Each has its own switch in Settings, and all four
-  are off until you turn them on there or from a card on Trends that asks once.
-  The data is read on your device when Trends shows it, used only to show your
-  own averages on nights you logged drinks and nights you recorded as no
-  alcohol, and then discarded. None of it is saved in the app, synced to
-  iCloud, written back to Health, or sent anywhere. You can turn a switch off,
-  or revoke access in Health, at any time. Tallyist reads no other Health data.
+  no-alcohol days. Where you share only recent data, it also reads the day that
+  sharing starts. You can grant, refuse, or revoke this at any time in the Health
+  app, or in the Settings app under Privacy & Security.
+- **Apple Health on Trends.** Only if you turn it on, Tallyist also reads five
+  other kinds of Health data: resting heart rate, sleep, heart rate variability,
+  sleeping wrist temperature, and your heart rate hour by hour, along with the
+  unit your Health app shows temperature in. Each kind has its own switch in
+  Settings, and all five are off until you turn them on there, or the first four
+  from a card on Trends that asks once. The data is read on your device when
+  Trends shows it, used only to work out your own averages, and then discarded.
+  The averages cover nights you logged drinks and nights you recorded as no
+  alcohol and, for your heart rate, the hours around each day's first drink and
+  the same hours on days you recorded as no alcohol. None of this is saved in the
+  app, synced to iCloud, written back to Health, or sent anywhere. You can turn a
+  switch off, or revoke access in Health, at any time. Tallyist reads no other
+  Health data.
 - **Apple Watch.** If you use Tallyist on Apple Watch, your iPhone sends two
   settings straight to your paired watch: your region and what the plus button
   logs, with the time it sent them. Nothing else about you travels that way,
@@ -119,10 +123,11 @@ charged.
   Account → iCloud → Manage Account Storage.
 - Data saved to Health is yours in Health: delete it there under Browse →
   Other Data → Alcohol Consumption. A drink you delete there leaves your
-  Tallyist log too, the next time you open the app. Deleting many days of drinks
-  there at once, as Health's Delete All does, leaves the drinks you logged in
-  Tallyist alone. Nothing Tallyist reads for Apple Health on Trends is ever
-  stored, so there is nothing of it to delete.
+  Tallyist log too, the next time you open the app, as long as Tallyist can
+  still save to Health. The drinks you logged in Tallyist stay in the log if you
+  delete more than 14 days of them there at once, or if you use Health's Delete
+  All and they are on more than three days. Nothing Tallyist reads for Apple
+  Health on Trends is ever stored, so there is nothing of it to delete.
 
 ## Changes to this policy
 

@@ -71,8 +71,13 @@ For the Android app, give your phone model and Android version instead.{% endif 
 </details>
 
 <details>
+<summary>Can I save a month or a year to Photos on my iPhone or iPad?</summary>
+<p>Yes. From version 1.9, tap Share, under the figures for the month or the year in the Calendar, then Save Image. For a year that has ended, Share may ask first whether you want the calendar or the year in review. The first time, iOS asks whether Tallyist may add to your photo library. Tallyist can only add, and can't see any of your photos. If you chose Don't Allow, Save Image isn't offered again until you choose Add Photos Only in the iOS Settings app, under Apps&nbsp;→ Tallyist&nbsp;→ Photos.</p>
+</details>
+
+<details>
 <summary>How do I delete my data?</summary>
-<p>Any entry you logged can be deleted in the app. A drink or a no-alcohol day that another app recorded in Apple Health is deleted in that app or in the Health app, and Tallyist follows. Deleting the app removes everything stored on the device.{% if state >= 2 %} On Apple Watch, deleting the watch app removes the watch's copy.{% endif %} iCloud copies can be removed in the iOS Settings app under your Apple Account → iCloud → Manage Account Storage. Drinks saved to Apple Health can be deleted there, under Browse → Other Data → Alcohol Consumption. From version 1.9, a drink you delete there leaves Tallyist too, the next time you open the app, as long as Tallyist can still save to Health. The drinks you logged in Tallyist stay if you delete more than 14 days of them there at once, or if you use Health's Delete All and they are on more than three days.</p>
+<p>Any entry you logged can be deleted in the app. A drink or a no-alcohol day that another app recorded in Apple Health is deleted in that app or in the Health app, and Tallyist follows. Deleting the app removes everything it stored on the device.{% if state >= 2 %} On Apple Watch, deleting the watch app removes the watch's copy.{% endif %} Pictures and files you saved to Photos or Files stay there until you delete them. iCloud copies can be removed in the iOS Settings app under your Apple Account → iCloud → Manage Account Storage. Drinks saved to Apple Health can be deleted there, under Browse → Other Data → Alcohol Consumption. From version 1.9, a drink you delete there leaves Tallyist too, the next time you open the app, as long as Tallyist can still save to Health. The drinks you logged in Tallyist stay if you delete more than 14 days of them there at once, or if you use Health's Delete All and they are on more than three days.</p>
 </details>
 
 <details>
